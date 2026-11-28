@@ -24,18 +24,22 @@ return {
         name = 'personal',
         path = '~/Documents/obsidian',
       },
-      -- {
-      --   name = 'windows',
-      --   path = '/mnt/c/Users/yonat/Documents/obsidian',
-      -- },
     },
 
+    mappings = {
+      ['<cr>'] = {
+        action = function()
+          return require('obsidian').util.smart_action()
+        end,
+        opts = { buffer = true, expr = true },
+      },
+    },
+    disable_frontmatter = true,
     ui = {
       -- enable = false,
     },
     -- see below for full list of options 👇
     completion = {
-      nvim_cmp = false,
       blink = true,
       min_chars = 2,
     },

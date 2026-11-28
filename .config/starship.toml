@@ -36,7 +36,7 @@ scan_timeout = 1000
 command_timeout = 1000
 
 [os]
-disabled = false
+disabled = true
 style = "bg:red fg:crust"
 
 [os.symbols]
